@@ -1,0 +1,23 @@
+# Concepts
+These documents cover more 'how things work' rather than the nitty-gritty stuff.
+* [Bag Control](https://github.com/Wentworth-IEEE/rovsquad18/wiki/Bag-Control)
+* [Interpreting Controller Data](https://github.com/Wentworth-IEEE/rovsquad18/wiki/Interpreting-Controller-Data)
+
+# Javascript packages
+Function-by-function breakdown per JS package.
+* [`bag-control`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/bag-control): A module that aids in sending commands to the lift bag.
+* [`botProtocol`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/botProtocol): TODO
+* [`botSocket`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/botSocket): TODO
+* [`controller`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/controller): TODO
+* [`deploy`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/deploy): TODO
+* [`nugget-logger`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/nugget-logger): TODO
+* [`remote`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/remote): TODO
+* [`surface`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/surface): TODO
+
+# Arduino Code
+Stuff about our Arduino code, details depending on the file.
+* TODO
+
+# Bash Scripts
+Overview of the bash script(s).
+* TODO
