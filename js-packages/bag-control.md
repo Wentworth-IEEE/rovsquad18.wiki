@@ -5,7 +5,8 @@ This module sends commands to the Adafruit Pro Trinket to emit tones for lift ba
 **pigpio**: Gives GPIO control on the Pi. Requires the `pigpio` C library to have been installed (this was done via git and `make`).
 
 # Functions
-## openBagOne()
+---
+## `openBagOne()`
 #### Paramters: None
 #### Returns: None
 ### Usage
@@ -14,7 +15,8 @@ openBagOne();
 ```
 This function tells the trinket to send the 'Open Bag One' command. GPIO pin 22 is set high, then returned to low after 100 ms using the `pulsePin(pin)` function.
 
-## closeBagOne()
+---
+## `closeBagOne()`
 #### Parameters: None
 #### Returns: None
 ### Usage
@@ -23,7 +25,8 @@ closeBagOne();
 ```
 This function tells the trinket to send the 'Close Bag One' command. GPIO pin 23 is set high, then returned to low after 100 ms using the `pulsePin(pin)` function.
 
-## openBagTwo()
+---
+## `openBagTwo()`
 #### Paramters: None
 #### Returns: None
 ### Usage
@@ -32,16 +35,18 @@ openBagTwo();
 ```
 This function tells the trinket to send the 'Open Bag Two' command. GPIO pin 24 is set high, then returned to low after 100 ms using the `pulsePin(pin)` function. 
 
-## openBagOne()
+---
+## `closeBagTwo()`
 #### Inputs: None
 #### Outputs: None
 ### Usage
 ```
-openBagOne();
+closeBagTwo();
 ```
-This function tells the trinket to send the 'Close Bag One' command. GPIO pin 25 is set high, then returned to low after 100 ms using the `pulsePin(pin)`
+This function tells the trinket to send the 'Close Bag Two' command. GPIO pin 25 is set high, then returned to low after 100 ms using the `pulsePin(pin)`
 
-## pulsePin(pin)
+---
+## `pulsePin(pin)`
 #### Parameters: `pin`, a gpio object referencing an output pin
 #### Outputs: None
 ### Usage
@@ -49,3 +54,5 @@ This function tells the trinket to send the 'Close Bag One' command. GPIO pin 25
 pulsePin(pin)
 ```
 This function pulses a pin (sets it to high, then returns it to low after 100 ms). `pin` is a `Gpio` object as defined by the `pigpio` module.
+
+---
