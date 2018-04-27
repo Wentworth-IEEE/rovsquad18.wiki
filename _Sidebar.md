@@ -1,7 +1,8 @@
 # Concepts
 These documents cover more 'how things work' rather than the nitty-gritty stuff.
-* [Bag Control](https://github.com/Wentworth-IEEE/rovsquad18/wiki/Bag-Control)
+* [Controlling the Lift Bag](https://github.com/Wentworth-IEEE/rovsquad18/wiki/Signaling-the-lift-bag)
 * [Interpreting Controller Data](https://github.com/Wentworth-IEEE/rovsquad18/wiki/Interpreting-Controller-Data)
+* [Network Streaming](): TODO
 
 # Javascript packages
 Function-by-function breakdown per JS package.
