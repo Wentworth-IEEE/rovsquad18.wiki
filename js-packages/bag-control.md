@@ -46,13 +46,3 @@ closeBagTwo();
 This function tells the trinket to send the 'Close Bag Two' command. GPIO pin 25 is set high, then returned to low after 100 ms using the `pulsePin(pin)`
 
 ---
-## `pulsePin(pin)`
-#### Parameters: `pin`, a gpio object referencing an output pin
-#### Outputs: None
-### Usage
-```
-pulsePin(pin)
-```
-This function pulses a pin (sets it to high, then returns it to low after 100 ms). `pin` is a `Gpio` object as defined by the `pigpio` module.
-
----
