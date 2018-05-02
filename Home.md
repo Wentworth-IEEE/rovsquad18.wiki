@@ -19,3 +19,12 @@ make sure you've bootstrapped first
 ```bash
 npm run test
 ```
+
+You can also run the bot in non-debug mode<br>
+```bash
+cd js
+npm install
+npm run bootstrap
+npm run deploy
+```
+(You don't need to `npm install` and `npm bootstrap` every time.)

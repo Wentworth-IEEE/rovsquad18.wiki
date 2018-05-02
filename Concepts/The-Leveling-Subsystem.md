@@ -29,7 +29,7 @@ The first part is easy- just set a duty cycle of 0%. The second bit is a little 
 ## Math breakdown
 Frequency equals 1 divided by T, where T is the period of oscillation. As a result, in our case T is the amount of time it takes to send one rising edge in milliseconds. The frequency is set by the PCA, and changing it isn't an option- the ESC's rely on it already. 
 
-The steps desired translates to how many rising edges are needed. Let this be S, and let the number of milliseconds needed for the given number of steps be m- this produces m=T*S. 
+The steps desired translates to how many rising edges are needed. Let this be S, and let the number of milliseconds needed for the given number of steps be m- this produces m=T\*S. 
 
 The frequency is set to 50hz- that's 50 rising edges in 1 second, which is 0.005 rising edges in a millisecond. So, to find the milliseconds to wait to produce the desired number of steps using a PWM signal at 50hz, multiply by 0.005. 
 
