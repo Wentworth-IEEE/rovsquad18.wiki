@@ -17,6 +17,13 @@ Function-by-function breakdown per JS package.
 * [`remote`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/remote): TODO
 * [`surface`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/surface): TODO
 
+# Systemd
+`systemd` allows us to start processes when the Pi powers on.
+* [`nugget.service`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/nugget.service)
+* [`nugget-mobius.service`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/nugget-mobius.service)
+* [`nugget-picam.service`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/nugget-picam.service)
+* [`nugget-templog.service`](https://github.com/Wentworth-IEEE/rovsquad18/wiki/nugget-templog.service)
+
 # Arduino Code
 Stuff about our Arduino code, details depending on the file.
 * TODO
@@ -24,3 +31,7 @@ Stuff about our Arduino code, details depending on the file.
 # Bash Scripts
 Overview of the bash script(s).
 * TODO
+
+# Custom Tools
+Tools we've created to make the usage and development process easier.
+* [`temp`](): TODO
